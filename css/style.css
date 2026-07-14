@@ -1,0 +1,217 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    /*height: 100%;*/
+    font-style: arial;
+    font-family: "Poppins", sans-serif;
+}
+#Bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.Nav {
+    padding: 10px;
+    /*filter: blur(5px);*/
+}
+
+.Nav .navbar ul {
+    display: flex;
+    flex-direction: row-reverse;
+    list-style: none;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.Nav .navbar ul li {
+    background-color: orangered;
+    padding: 15px;
+    border-radius: 30% 0% 30% 0%;
+}
+.Nav .navbar ul li a {
+    text-decoration: none;
+    color: white;
+}
+.Nav .navbar ul .search input {
+    height: 25px;
+    width: 250px;
+    outline: none;
+    padding: 15px;
+    border-radius: 20px;
+}
+#container .scroll {
+    overflow-x: auto;
+    gap: 3em;
+    display: flex;
+}
+.scroll::-webkit-scrollbar {
+    display: none;
+}
+#container .scroll .books-img {
+    display: flex;
+    /*flex-wrap: wrap;*/
+    gap: 3em;
+    animation: spin 10s infinite linear;
+    align-items: center;
+}
+#container .scroll .books-img div img {
+    flex: 0 0 5em;
+    border-radius: 20%;
+}
+#container #content h1 {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    font-size: 60px;
+}
+@keyframes spin {
+    from {
+        translate: 0;
+    }
+    to {
+        translate: -100%;
+    }
+}
+
+.collections {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    margin-top: 35vh;
+    padding: 0 50px 0 50px;
+}
+.author-img {
+    clip-path: circle(50% at 50% 50%);
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+.collections .author1 {
+    border: 1 px solid green;
+    width: full;
+}
+
+.collections .author1 {
+    text-align: justify;
+    text-shadow: 50px 2px 4px rgba(0, 0, 0, 0.2);
+}
+.collections .author1 h2 {
+    text-align: center;
+}
+.collections .author2 {
+    text-align: justify;
+}
+.collections .author2 h2 {
+    text-align: center;
+}
+
+.collections .author3 {
+    text-align: justify;
+    padding-top: 0;
+}
+
+.collections .author3 h2 {
+    text-align: center;
+}
+
+.collections .author4 {
+    text-align: justify;
+}
+
+.collections .author4 h2 {
+    text-align: center;
+}
+
+.form {
+    max-width: 450px;
+    /*height: full;*/
+    margin: 20vh auto;
+    /*padding: 20px;*/
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+    background-color: #c9d6ff;
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+    box-shadow: 0 20px 35px rgba(0, 0, 1, 0.9);
+    height: auto;       /* Fixed height (jaise 400px) ko hata kar auto kar dein */
+    min-height: 350px;  /* Minimum height set karein taaki box bilkul pichak na jaye */
+    padding: 30px;      /* Content ke charo taraf space ke liye */
+}
+.form label {
+    font-size: 20px;
+    font-weight: 800;
+}
+.form input,
+.form textarea {
+    padding: 25px;
+    gap: 20px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+.form h1 {
+    text-align: center;
+    color: lightslategrey;
+    text-transform: uppercase;
+}
+
+.form button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 20px;
+}
+.form button:hover {
+    background-color: lightslategrey;
+    transition: background-color 0.3s ease;
+}
+.form p {
+    text-align: center;
+    margin-top: 15px;
+}
+.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+/*#registerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: justify;
+    justify-content: center;
+    margin-bottom: 20px;
+}*/
+
+#books-header {
+    text-align: center;
+}
+
+.video {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#books-content {
+    display: grid;
+    grid-template-rows: repeat(4, 1fr);
+    gap: 16px;
+    grid-template-columns: repeat(1, 1fr);
+}
