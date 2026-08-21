@@ -5,7 +5,7 @@
   "main": "script.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start":"npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch --minify"
+    "start": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch --minify"
   },
   "repository": {
     "type": "git",
@@ -21,5 +21,8 @@
   "homepage": "https://github.com/ruhit-sinha/Fourth-project#readme",
   "devDependencies": {
     "tailwindcss": "^4.3.3"
+  },
+  "dependencies": {
+    "@animateicons/react": "^0.4.3"
   }
 }

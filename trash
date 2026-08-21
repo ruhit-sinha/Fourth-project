@@ -1,3 +1,16 @@
 .collections .author1 p {
     /*letter-spacing: 2px;*/
 }
+
+
+<div class="w-[175px] md:overflow-hidden md:w-fit h-270px object-fit shadow rounded">
+          <img
+            src="Assets/Books/book1.jpg"
+            alt="Book Image"
+            class="w-[160px] h-[200px] md:h-[365px] w-[270px] object-fit"
+          />
+          <p class="text-sm md:flex gap-1.5 md:text-2xs p-3.5"><span class="md:flex">price- </span>$50</p>
+          <div class="md:flex items-center justify-center bg-black rounded p-2.5 hover:bg-white cursor-pointer shadow">
+          <button type="button" class="text-1xl text-center text-white  hover:text-black cursor-pointer">Add Cart</button>
+          </div>
+        </div>

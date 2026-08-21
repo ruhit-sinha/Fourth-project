@@ -6,24 +6,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BOOKS COLLECTIONS</title>
     <link rel="stylesheet" href="./css/style.css">
-    <script src="src/script.js" defer></script>
+    <script src="script.js" defer></script>
     <link rel="icon" type="image/jpg" href="Assets/logo/logo.jpg" class="logo">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/turbolinks/5.2.0/turbolinks.js"></script>
 </head>
 
 <body>
-    <video id="Bg-video" width="2000px" autoplay loop muted>
+    <video id="Bg-video" autoplay loop muted>
         <source src="Assets/media/bg.mp4" type="video/mp4">
     </video>
     <!--<header>
         <h1>This is my fourth prjects::</h1>
     </header>-->
     <nav class="Nav">
-
         <div class="navbar">
             <ul>
-
                 <li><a href="#">Home</a></li>
                 <li><a href="#">About</a></li>
                 <li><a href="#">Details</a></li>
@@ -31,7 +29,7 @@
                 <div class="search">
                     <input type="text" placeholder="Search...">
                 </div>
-                <img src="Assets/pics/logo.svg" alt="Logo" width="50px" height="50px">
+                <img src="Assets/pics/logo.svg" alt="Logo" width="50px" height="50px" class="logo">
             </ul>
         </div>
     </nav>
@@ -61,7 +59,7 @@
         </div>
         <div class="collections">
             <div class="author1">
-                <img class="author-img" src="Assets/Authors/Author1.jpg" alt="Logo" width="100px" height="full">
+                <img class="author-img" src="Assets/Authors/Author1.jpg" alt="Author 1 pic" width="100px" height="full">
                 <h2>J.R.R. Tolkien</h2>
                 <p>Johann Wolfgang Goethe was born on 28 August 1749 in Frankfurt am Main, Germany as son of a lawyer.
                     After growing up in a privileged upper middle class family, he studied law in Leipzig from 1765 to
@@ -130,22 +128,22 @@
         </div>
         <form action="/login" method="post" class="form">
             <h1>login</h1>
-            <label for="name">Username</label>
+            <label for="name" class="label">Username</label>
             <input type="text" name="name" id="name" placeholder="Enter your username" class="username">
-            <label for="password">Password</label>
+            <label for="password" class="label">Password</label>
             <input type="password" name="password" id="password" placeholder="Enter your password"
                 class="password">
-            <button type="submit">Login</button>
+            <button type="submit" class="login-btn">Login</button>
             <p>create an account <a href="#" class="sign-up">sign up</a></p>
         </form>
         <form action="/login" method="post" class="form" id="registerForm" style="display: none;">
             <h1>Register</h1>
-            <label for="name">Username</label>
+            <label for="name" class="label">Create Username</label>
             <input type="text" name="name" id="name" placeholder="Enter your username" class="username">
-            <label for="password">Password</label>
+            <label for="password" class="label">Create Password</label>
             <input type="password" name="password" id="password" placeholder="Enter your password"
                 class="password">
-            <button type="submit">Submit</button>
+            <button type="submit" class="register-btn">Submit</button>
             <p>Already have an account? <a href="#" class="sign-in">sign in</a></p>
         </form>
     </div>
