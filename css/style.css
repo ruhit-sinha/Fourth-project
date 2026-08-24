@@ -306,4 +306,8 @@ body {
         padding: 12px;
         margin-top: 0;
     }
+
+    #container #content h1{
+        font-size: 50px;
+    }
 }
